@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">File Inspector</string>
+    <string name="app_subtitle">AI File, Media &amp; APK Inspector</string>
+    <string name="cd_hero_illustration">Cyber forensic file and APK scanner illustration</string>
+    <string name="cd_pick_file">Pick a file, video, or APK to inspect</string>
+    <string name="cd_toggle_language">Switch interface and AI analysis language</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_copy_hash">Copy SHA-256 hash</string>
+    <string name="cd_copy_raw">Copy raw metadata</string>
+    <string name="cd_share_report">Share inspection report</string>
+    <string name="cd_retry_ai">Retry AI analysis</string>
+    <string name="cd_file_category_icon">File category badge</string>
+    <string name="cd_ai_status_icon">AI security analysis status</string>
+    <string name="cd_history_item">Open previously inspected file</string>
+</resources>
